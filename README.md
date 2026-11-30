@@ -25,38 +25,38 @@ I lead the engineers who make service and logistics robots **see, localize and m
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/ohora23/physicalai-sim2real-camera"><img src="assets/sim2real.jpg" alt="PhysicalAI Sim2Real Camera" width="100%"></a>
+<h3><a href="https://github.com/ohora23/physicalai-sim2real-camera">PhysicalAI Sim2Real Camera</a></h3>
+<p>Makes MuJoCo and Genesis cameras behave like the robot's real one: distortion, noise, motion blur, rolling shutter, depth artefacts, latency and drops, fitted from real captures. ~0.3 ms per frame on the GPU path.</p>
+<p><sub>Python · Apache-2.0</sub> · <a href="https://ohora23.github.io/physicalai-sim2real-camera/">project page →</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ohora23/risk-aware-g1-walking"><img src="assets/risk-aware-walking.jpg" alt="Risk-Aware G1 Walking" width="100%"></a>
+<h3><a href="https://github.com/ohora23/risk-aware-g1-walking">Risk-Aware G1 Walking</a></h3>
+<p>A planning layer for a pretrained Unitree G1 walking policy in MuJoCo: 3D risk maps, MPPI with a spatio-temporal person cost (contacts <b>18/30 → 3/30</b>) and side-stepping through gaps narrower than the robot.</p>
+<p><sub>Python · Apache-2.0</sub> · <a href="https://ohora23.github.io/risk-aware-g1-walking/">project page →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/ohora23/Axon_SDK_for_PhysicalAI"><img src="assets/axon.jpg" alt="axon" width="100%"></a>
 <h3><a href="https://github.com/ohora23/Axon_SDK_for_PhysicalAI">axon</a></h3>
 <p>Zero-copy data transport for Physical AI along the sensor → accelerator → real-time control path. <b>7–19×</b> lower cross-process GPU latency than ROS 2.</p>
 <p><sub>C++ · Apache-2.0</sub> · <a href="https://ohora23.github.io/Axon_SDK_for_PhysicalAI/">project page →</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ohora23/physicalai-sim2real-camera"><img src="assets/sim2real.jpg" alt="PhysicalAI Sim2Real Camera" width="100%"></a>
-<h3><a href="https://github.com/ohora23/physicalai-sim2real-camera">PhysicalAI Sim2Real Camera</a></h3>
-<p>Makes MuJoCo and Genesis cameras behave like the robot's real one: distortion, noise, motion blur, rolling shutter, depth artefacts, latency and drops, fitted from real captures. ~0.3 ms per frame on the GPU path.</p>
-<p><sub>Python · Apache-2.0</sub> · <a href="https://ohora23.github.io/physicalai-sim2real-camera/">project page →</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://github.com/ohora23/edge-pointdit-regression-distillation"><img src="assets/edge-pointdit.jpg" alt="Edge-PointDiT" width="100%"></a>
 <h3><a href="https://github.com/ohora23/edge-pointdit-regression-distillation">Edge-PointDiT</a></h3>
 <p>Transparent-object depth on a 2-TOPS RK3588 NPU: PointDiT reproduction retargeted from diffusion to regression, fp16 bit-exact with PyTorch.</p>
 <p><sub>Python · Apache-2.0</sub> · <a href="https://ohora23.github.io/edge-pointdit-regression-distillation/">project page →</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/ohora23/memgarden"><img src="assets/memgarden.jpg" alt="MemGarden" width="100%"></a>
 <h3><a href="https://github.com/ohora23/memgarden">MemGarden</a></h3>
 <p>Long-term memory for AI coding agents: local-LLM fact extraction and hybrid recall in one Rust binary on one SQLite file.</p>
 <p><sub>Rust · MIT</sub> · <a href="https://ohora23.github.io/memgarden/">project page →</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/ohora23/leap-motion-linux-revival"><img src="assets/leap.jpg" alt="Leap Motion Linux Revival Kit" width="100%"></a>
-<h3><a href="https://github.com/ohora23/leap-motion-linux-revival">Leap Motion Linux Revival Kit</a></h3>
-<p>The original Leap Motion Controller back on modern Linux after Ultraleap shut down: archived packages, a udev fix, a live visualizer.</p>
-<p><sub>Shell · Python · MIT</sub> · <a href="https://ohora23.github.io/leap-motion-linux-revival/">project page →</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ohora23/local-llm-toolkit"><img src="assets/local-llm.jpg" alt="Local LLM Toolkit" width="100%"></a>
@@ -66,6 +66,8 @@ I lead the engineers who make service and logistics robots **see, localize and m
 </td>
 </tr>
 </table>
+
+Also: [**Leap Motion Linux Revival Kit**](https://github.com/ohora23/leap-motion-linux-revival) — the original Leap Motion Controller back on modern Linux after Ultraleap shut down ([page](https://ohora23.github.io/leap-motion-linux-revival/)).
 
 ## 🔭 Focus
 
